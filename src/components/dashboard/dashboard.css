@@ -1,0 +1,17 @@
+.dashboard {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #ffe6f2;
+  }
+  
+  .dashboard button {
+    padding: 10px 20px;
+    background: #ff69b4;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 15px;
+  }
