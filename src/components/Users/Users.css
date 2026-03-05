@@ -1,0 +1,40 @@
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.user-item {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #e0e7ff;
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.user-info { flex-grow: 1; }
+.user-info strong { display: block; font-size: 1.1rem; }
+.user-info p { margin: 0; color: var(--text-muted); font-size: 0.9rem; }
+
+.connect-btn {
+  background: #f0f4f8;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+}
